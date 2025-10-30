@@ -1,0 +1,12 @@
+{
+  "name": "zkpverify",
+  "version": "1.0.0",
+  "description": "ZKP Verification Chaincode",
+  "main": "index.js",
+  "scripts": {
+    "start": "fabric-chaincode-node start"
+  },
+  "dependencies": {
+    "fabric-shim": "^2.5.8"
+  }
+}
